@@ -7,7 +7,7 @@
 
 ![Google's Model Comparison](https://1.bp.blogspot.com/-vleNCv0Au08/Xf1Ajms5u0I/AAAAAAAAFDM/fuaBlAsVDn0VjIuvgTwKTFpgL10FEG3RgCLcBGAsYHQ/s1600/image1.png)
 
-### Follows Chronological Order
+**Follows Chronological Order**
 - [Attention is All you Need | 2017](https://paperswithcode.com/paper/attention-is-all-you-need)
 - [GPT | 2018](https://paperswithcode.com/method/gpt)
 - [BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding | 2019](https://paperswithcode.com/paper/bert-pre-training-of-deep-bidirectional)
