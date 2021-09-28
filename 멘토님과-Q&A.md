@@ -3,7 +3,7 @@
 - Q2. KoNLPy에서 mecab이 일본어 tokenizing 기반으로 만들어진 걸로 아는데, 이게 제일 빠르고 성능이 좋은 이유는 뭘까?
 
 
-### 논문
+### NLP Papers listing
 
 ![Google's Model Comparison](https://1.bp.blogspot.com/-vleNCv0Au08/Xf1Ajms5u0I/AAAAAAAAFDM/fuaBlAsVDn0VjIuvgTwKTFpgL10FEG3RgCLcBGAsYHQ/s1600/image1.png)
 
