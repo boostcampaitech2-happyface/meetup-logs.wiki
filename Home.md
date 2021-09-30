@@ -10,3 +10,4 @@
 - [2021-09-27](https://github.com/boostcampaitech2-happyface/meetup-logs/wiki/2021-09-27): P-Stage 첫날
 - [2021-09-28](https://github.com/boostcampaitech2-happyface/meetup-logs/wiki/2021-09-28): P-stage 관련 Q&A 진행: Embedding Size difference(Roberta vs BERT), Special Token에 Semicolon 추가 여부, 라벨을 나누는 방식이 무엇일까, Data Imbalance 해결 방법, token_type_ids는 무엇인가, tokenizer error, 디버깅 꿀팁
 - [2021-09-29](https://github.com/boostcampaitech2-happyface/meetup-logs/wiki/2021-09-29): P-stage 관련 Q&A 진행: multitask(relation 여부 -> 무슨 relation인지), 따옴표 전처리 방식, sentencepiece vs wordpiece, hidden state 처리 관련, WiC의 정답은 어디에서 나오는가
+- [2021-09-30](https://github.com/boostcampaitech2-happyface/meetup-logs/wiki/2021-09-30): P-stage 관련 각자 진행한 사항 공유
