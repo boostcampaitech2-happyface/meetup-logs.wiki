@@ -15,6 +15,19 @@ Improved Baseline은 Embedding Layer을 resize하지 않아도 되는 간편함�
 - MRC에서 어려운 것들이 있는데, paragraph 된 문장들이나 대명사들, Unanswerable question등등 있음.
 - 또한 여러 문장을 참고해야만 답을 찾을 수 있는 질문들도 존재함.
 - MRC에서는 huggingface의 datasets 라이브러리가 중요해보인다.
+```python
+tokenized_examples = tokenizer(
+        examples["question"],
+        examples["context"],
+        truncation="only_second",  # Truncate to max_length. This will only truncate the second sequence of a pair.
+        max_length=max_seq_length,
+        stride=doc_stride,
+        return_overflowing_tokens=True, # Whether or not to return overflowing token sequences.
+        return_offsets_mapping=True,  # Whether or not to return (char_start, char_end) for each token.
+        padding="max_length",
+    )
+```
+- 위 코드의 parameter들이 정확히 어떻게 작용하는지 이해하기가 조금 어려움 -> 공부가 필요할듯
 ### 연주
 
 ### 현수
