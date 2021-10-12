@@ -17,3 +17,7 @@
 
 ### 3주차
 - [2021-10-06](https://github.com/boostcampaitech2-happyface/meetup-logs/wiki/2021-10-06): P-stage 마무리 작업
+
+
+### 4주차
+- [2021-10-12]()
