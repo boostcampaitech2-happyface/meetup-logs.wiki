@@ -16,6 +16,8 @@ Improved Baseline은 Embedding Layer을 resize하지 않아도 되는 간편함�
 - 또한 여러 문장을 참고해야만 답을 찾을 수 있는 질문들도 존재함.
 - MRC에서는 huggingface의 datasets 라이브러리가 중요해보인다.
 ```python
+# 1강 실습코드
+# https://drive.google.com/file/d/1h_kRXyuc0w4rHD7LCCbVBB26Savy5yy1/view
 tokenized_examples = tokenizer(
         examples["question"],
         examples["context"],
