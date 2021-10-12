@@ -38,4 +38,8 @@ Improved Baseline은 Embedding Layer을 건드리지 않기 때문에, 기존에
 ### 세현
 
 ### 성욱
+- MRC : 지문을 이해하고 주어진 질의의 답변을 추론 / 질문이 들어오면 Search Engine을 통해 지문을 찾고 지문 내에서 정답을 찾는 방식
+- What makes MRC difficult? 
+    - Paraphrased : 같은 의미의 문장이지만 다른 단어들로 구성될 경우 기계가 다른 단어를 같은 의미로 받아들이기 쉽지 않다.
+    - Coreference Resolution : 대명사를 지칭하고 있는지 명확히 알 수 없어 기계가 문장을 제대로 이해하기 어렵다. -> **대명사가 지칭하고 있는 것을 찾아내는 task를 진행함으로서 MRC를 조금 더 원활히 진행**할 수 있다.
 
