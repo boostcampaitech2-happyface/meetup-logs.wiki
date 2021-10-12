@@ -16,7 +16,10 @@
 - [2021-09-30](https://github.com/boostcampaitech2-happyface/meetup-logs/wiki/2021-09-30): P-stage 관련 각자 진행한 사항 공유
 
 ### 3주차 Peer Session Log
+- [2021-10-05](https://github.com/boostcampaitech2-happyface/meetup-logs/wiki/2021-10-05): 연휴에 작업한 것들 정리
 - [2021-10-06](https://github.com/boostcampaitech2-happyface/meetup-logs/wiki/2021-10-06): P-stage 마무리 작업
+- [2021-10-07](https://github.com/boostcampaitech2-happyface/meetup-logs/wiki/2021-10-07): 마지막 score 끌어올리기 작업
+- [2021-10-08](https://github.com/boostcampaitech2-happyface/meetup-logs/wiki/2021-10-08): 대회 종료! 주말에 할 것들
 
 
 ### 4주차 Peer Session Log
