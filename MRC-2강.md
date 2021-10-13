@@ -16,6 +16,23 @@ Improved Baseline은 Embedding Layer을 resize하지 않아도 되는 간편함�
 - 평가방법
 em과 f1스코어를 이용해서 평가.
 ### 준홍
+- Extraction-based MRC -> 평가방법 두가지 1. EM 2. F1 Score
+- 정답이 sentence 안에 있으므로 idx 값으로 답이 return된다.
+- Tokenization 은 BPE 방식을 많이 쓴다.
+```python
+# QA에 사용되는 context는 문장이 길 수도 있기 때문에 stride 만큼 겹치게 넣어서 쪼개준다.
+# 쪼개진 곳에서 정답 idx 후보를 고른뒤에 확률이 제일 높은것을 고름.
+tokenized_examples = tokenizer(
+    examples["question"],
+    examples["context"],
+    truncation="only_second",  # max_seq_length까지 truncate한다. pair의 두번째 파트(context)만 잘라냄.
+    max_length=max_seq_length,
+    stride=doc_stride, # QA
+    return_overflowing_tokens=True, # 길이를 넘어가는 토큰들을 반환할 것인지
+    return_offsets_mapping=True,  # 각 토큰에 대해 (char_start, char_end) 정보를 반환한 것인지
+    padding="max_length",
+)
+```
 
 ### 연주
 **실습코드 `prepare_train_features()`**
