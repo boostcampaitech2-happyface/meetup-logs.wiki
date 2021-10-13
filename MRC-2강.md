@@ -14,7 +14,7 @@ Improved Baseline은 Embedding Layer을 resize하지 않아도 되는 간편함�
 
 ### 연주
 - `truncation="only_second"`, `max_length`, `stride`
-  - context의 길이는 max_seq_length만큼 자르고, 서로 doc_stride만큼 겹치게 slice (len(`offset_mapping)` = 384
+  - context의 길이는 max_seq_length만큼 자르고, 서로 doc_stride만큼 겹치게 slice (len(offset_mapping) = 384)
 - `offset mapping` : sub token의 (start, end)
 ![image](https://user-images.githubusercontent.com/45934191/137062611-2905a0af-1f3f-4414-b0f5-7a9fe09be4e6.png)
 - `overflow_to_sample_mapping` : 몇 번째 example인지
