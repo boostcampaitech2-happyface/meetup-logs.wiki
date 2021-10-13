@@ -13,6 +13,7 @@ Improved Baseline은 Embedding Layer을 resize하지 않아도 되는 간편함�
 ### 준홍
 
 ### 연주
+**실습코드 `prepare_train_features()`**
 - `truncation="only_second"`, `max_length`, `stride`
   - context의 길이는 max_seq_length만큼 자르고, 서로 doc_stride만큼 겹치게 slice (len(offset_mapping) = 384)
 - `offset mapping` : sub token의 (start, end)
