@@ -32,6 +32,6 @@ Improved Baseline은 Embedding Layer을 건드리지 않기 때문에, 기존에
 - **TF의 다양한 방법론**
     - Adjusted for doc length(TF)
     - binary
-    -log normalization 등의 방식 존재
+    - log normalization 등의 방식 존재
 - BM25
     - **Heuristic하게 TF-IDF를 변경하여 사용해보기**
