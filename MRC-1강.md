@@ -48,7 +48,21 @@ MRC 종류
 - ROUGE-L / BLEU : descriptive anwer. n-gram으로 비율 계산
 
 ### 현수
-Improved Baseline은 Embedding Layer을 건드리지 않기 때문에, 기존에 있는 hidden features를 그대로 사용함으로서, initiialized된 special token을 활용하지 않는 장점이 있다.
+* Types of MRC datasets:
+    * Extractive: 지문 속에 존재하는 질문에 대한 답 추출
+    * Descriptive/Narrative: 지문 속에 존재하지 않을 수도 있는 답을 생성
+    * Multiple-choice : 질문에 대한 답을 보기 중 선택
+
+* Metrics
+    * EM & F1
+        * EM (Exact Match): 예측한 답과 Ground-truth이 정확히 일치하는 샘플의 비율
+        * F1: 예측한 답과 Ground truth 사이 token overlap을 f1으로 계산
+    * 이번 대회에서는 EM을 중점으로 평가
+
+* Challenges:
+    * Unanswerable questions (questions without answers)
+    * Multi-hop reasoning
+    * Paraphrasing
 
 ### 세현
 
