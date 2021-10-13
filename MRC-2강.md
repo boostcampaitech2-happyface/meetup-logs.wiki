@@ -13,6 +13,14 @@ Improved Baseline은 Embedding Layer을 resize하지 않아도 되는 간편함�
 ### 준홍
 
 ### 연주
+- `truncation="only_second"`, `max_length`, `stride`
+  - context의 길이는 max_seq_length만큼 자르고, 서로 doc_stride만큼 겹치게 slice (len(`offset_mapping)` = 384
+- `offset mapping` : sub token의 (start, end)
+  ![image](https://user-images.githubusercontent.com/45934191/137062539-6deefd95-3972-484d-89c7-25fb917b027a.png)
+- `overflow_to_sample_mapping` : 몇 번째 example인지
+- `token_start_index`, `token_end_index` 
+  : answer가 현재 span(max seq length만큼 잘린 context) 을 벗어나면 0 (cls index)
+  span 내부에 있다면 각각 answer의 시작점과 끝점으로 옮김
 
 ### 현수
 Improved Baseline은 Embedding Layer을 건드리지 않기 때문에, 기존에 있는 hidden features를 그대로 사용함으로서, initiialized된 special token을 활용하지 않는 장점이 있다.
