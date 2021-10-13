@@ -31,6 +31,14 @@ tokenized_examples = tokenizer(
 ```
 - 위 코드의 parameter들이 정확히 어떻게 작용하는지 이해하기가 조금 어려움 -> 공부가 필요할듯
 ### 연주
+MRC 종류
+- Extractive Answer Datasets : 질의에 대한 답이 항상 주어진 지문의 segment(span)으로 존재 (SQuAD, KorQuAD 등)
+- Descriptive/Narrative Answer Datasets : 답이 지문 내에서 추출된 span이 아닌 질의를 보고 생성된 sentence(free-form)의 형태
+- Multiple-choice Datasets  : choice를 주고 정답 고르는 형태
+
+평가방법
+- Exact Match / F1 score : extractive answer + multiple-choice
+- ROUGE-L / BLEU : descriptive anwer. n-gram으로 비율 계산
 
 ### 현수
 Improved Baseline은 Embedding Layer을 건드리지 않기 때문에, 기존에 있는 hidden features를 그대로 사용함으로서, initiialized된 special token을 활용하지 않는 장점이 있다.
