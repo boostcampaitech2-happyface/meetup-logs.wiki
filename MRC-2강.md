@@ -9,7 +9,12 @@ Improved Baseline은 Embedding Layer을 resize하지 않아도 되는 간편함�
 ```
 
 ### 재영
-
+-Extraction-basedMRC는 지문속에 정답이 있는 qa문제
+- 텍스트를 토크나이징해서 주어진 문장을 전처리함
+- Extraction-basedMRC는 분류문제!, 마지막 fc 레이어가 start,end의 두개의 차원으로 바꿔서 파인튜닝
+- 가능한 조합에 대해서 가장 높은 start의 확률을 가진 토큰부터 높은 end확률을 가지는 토큰까지를 정답으로 출력한다. -> 시작위치와 끝위치를 예측하도록 하는 분류문제
+- 평가방법
+em과 f1스코어를 이용해서 평가.
 ### 준홍
 
 ### 연주
