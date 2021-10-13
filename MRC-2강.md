@@ -46,7 +46,14 @@ tokenized_examples = tokenizer(
   span 내부에 있다면 각각 answer의 시작점과 끝점으로 옮김
 
 ### 현수
-Improved Baseline은 Embedding Layer을 건드리지 않기 때문에, 기존에 있는 hidden features를 그대로 사용함으로서, initiialized된 special token을 활용하지 않는 장점이 있다.
+* Extraction Based MRC
+    * 질문의 답변이 항상 지문 내 Span으로 존재
+    * 전체적인 pipeline: pre-processing -> Model Input/Ouput & Fine-tuning -> Post-processing
+    * 문서 내 존재하는 단어 토큰들 중 질문에 대한 답에 해당하는 부분의 시작과 끝 위치를 알면 정답 맞출 수 있음
+    * Extraction의 Ground truth 역시 지문 내에 존재하며 EM로 평가하기 때문에 NLG 학습보단 시작 끝 위치를 예측하도록 Classification 문제로 치환
+* Post-processing:
+    * 불가능한 답 제거
+    * 최적의 답 찾기 
 
 ### 세현
 
