@@ -9,6 +9,13 @@ Improved Baseline은 Embedding Layer을 resize하지 않아도 되는 간편함�
 ```
 
 ### 재영
+- mrc
+질문을 이해하고 지문에서 그에 맞는 답을 하는 테스크,
+- mrc의 종류
+- Extractive AnswerDatasets : 문제에 정답이 들어있다. 그래서 지문에서 적절한 답을 가져오는 테스크,, classification!
+ - Descriptive/NarrativeAnswerDatasets: 지문속에 답이 있지 않고 적절한 답을 생성해내야하는 테스크,당연히 더 어렵다. generate!
+ - 비슷한 의미의 단어들을 이해하는 것이 필요하다. 특히 고유명사와 이를 지칭하는 대명사 간의 관계를 추출해내는 것이 중요하다.
+ 여러 문서에 걸쳐 정답을 찾아내야 할 수도 있으며 논리적인 추론과정이 필요할 수도 있다. --> 높은 수준의 이해능력이 필요하다.
 
 ### 준홍
 - MRC의 종류가 어려가지가 있으며 지문 내에서 추출, 질의를 보고 생성하는 generative 한것, 객관식 형태가 있다.
