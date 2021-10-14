@@ -26,7 +26,7 @@ Improved Baseline은 Embedding Layer을 건드리지 않기 때문에, 기존에
     - Question BERT [CLS] token과 Passage BERT [CLS] token 사이의 유사도를 구할 때, **유사도를 구하는 다양한 방법론** 생각해보기
     - Question BERT, Passage BERT에서 BERT가 아닌 **다양한 PLM 모델을 활용**하여 fine-tuning 할 수 있다.
     - 유사도를 구할 때, [CLS] token에 대한 embedding vector를을 사용하는데, **다른 유의미한 token**은 없을까?
-    - Negative Sampling을 진행할 때, Negative Example를 선택하는 방법론을 여러가지 적용해보기 (ex, 높은 TF-IDF score를 가지지만 답을 포함하지 않은 샘플 등) -> 실제로 정확도가 많이 올랐다고 한다.
+    - Negative Sampling을 진행할 때, **Negative Example를 선택하는 방법론**을 여러가지 적용해보기 (ex, 높은 TF-IDF score를 가지지만 답을 포함하지 않은 샘플 등) -> 실제로 정확도가 많이 올랐다고 한다.
 - How to make better dense encoding
     - 학습 방법 개선 (e.g. DPR) -> Reference Paper 참조
     - 인코더 모델 개선 (BERT보다 큰, 정확한 Pre-trained 모델)
