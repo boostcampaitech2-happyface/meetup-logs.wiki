@@ -15,7 +15,11 @@ Improved Baseline은 Embedding Layer을 resize하지 않아도 되는 간편함�
 ### 연주
 
 ### 현수
-Improved Baseline은 Embedding Layer을 건드리지 않기 때문에, 기존에 있는 hidden features를 그대로 사용함으로서, initiialized된 special token을 활용하지 않는 장점이 있다.
+* Generation Based MRC
+   * 주어진 지문과 질문을 보고, 답변을 생성 (NLG)
+   * 생성이 요구되기 때문에 Seq2seq 구조
+   * 평가방법: EM (same as Extraction based), ROUGE-L, BLEU
+   * Models: BART
 
 ### 세현
 
