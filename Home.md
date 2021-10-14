@@ -34,4 +34,4 @@
 - [MRC 5강](https://github.com/boostcampaitech2-happyface/meetup-logs/wiki/MRC-5%EA%B0%95)
 - [MRC 6강](https://github.com/boostcampaitech2-happyface/meetup-logs/wiki/MRC-6%EA%B0%95)
 - [MRC 7강](https://github.com/boostcampaitech2-happyface/meetup-logs/wiki/MRC-7%EA%B0%95)
-- [MRC Offie Hour](https://github.com/boostcampaitech2-happyface/meetup-logs/wiki/2021-10-14-Baseline-Office-Hour)
+- [MRC Office Hour](https://github.com/boostcampaitech2-happyface/meetup-logs/wiki/2021-10-14-Baseline-Office-Hour)
