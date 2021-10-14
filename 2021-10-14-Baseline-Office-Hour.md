@@ -29,3 +29,19 @@ Q. context가 두개로 잘렸다고 가정하고, answer가 잘린 두개의 co
 Q. extraction-based랑 generation-based mrc의 결과를 앙상블할 수도 있나요!! .. 어떤식으로 output앙상블이 가능한 지 더 여쭤봐도 될까요!
 - BLUE Score일 수도 있고, Rule base로 걸러서 어떤 모델의 output을 선택할 것인지의 ensemble로 보셔도 될 것 같고. 
 - 아니면 단일 모델로 extraction-based와 generation-based를 합쳐도 됩니다. extraction-based나 generation-based는 encoder을 활용하는 거기 때문에, loss를 같은 걸 쓰고 backpropogation을 같이 할 수 있을 겁니다. 이건 여러분들이 시도를 해보시고. 
+
+
+Q. MRC챌린지에서 korquad로 pretrained된 모델을 사용해도 되나요? 외부 데이터셋은 사용말라고 써저있긴한데 기학습 가중치는 제한없이 허용된다고 해서 그렇습니다.
+- KorQuad로 저장되어 있는 모델을 finetuning하는 것을 허용할 것 같습니다. 
+- Weight 어떤 건 허용이 되고, 어떤 건 안 되는지는 내일 아침에 공지로 내보낼 예정입니다.
+
+Q. mrc 이외의 모델을 사용해서 모델을 중간중간에 inference하면서 활용하는 것은 허용되는건가요?
+- 네.
+
+### Useful MRC Reference
+- https://github.com/kakaobrain/pororo
+- https://github.com/EricFillion/happy-transformer
+- https://github.com/hellohaptik/multi-task-NLP
+- https://github.com/facebookresearch/DrQA
+- https://github.com/deepset-ai/FARM
+- https://github.com/lebrice/SimpleParsing
