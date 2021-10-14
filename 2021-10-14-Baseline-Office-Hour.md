@@ -1,3 +1,4 @@
+## Q&A
 Q. truncation을 하면 새로운 예제가 되는데, stride를 줘서 이전 예제와의 연결성을 부여하는 이유를 알 수 있을까요!? 저는 혹여나 answer이 잘리는 문제를 조금이라도 더 방지하기 위함이라고 생각했습니다.!
 - 하나의 인풋이 길이가 너무 길어지게 되면 PLM을 사용할 경우에는 max len을 설정해줄 수 밖에 없습니다. 따라서 해당 값으로 truncate만 해주게 될 경우 우리는 문장의 앞쪽 fragment만 학습을 하게 됩니다. 긴 길이의 문장도 PLM으로 처리하면서 + 뒷쪽 문장도 같이 보기위해서 stride를 사용하고, 최대한 앞쪽 context를 반영하기 위해 연결성을 방지합니다. ( answer이 잘리는 문제는 stride를 걸어도 생기긴 합니다)
 
@@ -25,6 +26,8 @@ Q. context가 두개로 잘렸다고 가정하고, answer가 잘린 두개의 co
 - 과제가 baseline 파악에 너무너무 도움이 되었습니다 ㅎㅎㅎ
 - import *은 하지 않기로 ㅎㅎ,,, 어디에서 오는 지 알 수 없다,.
 
+## Recommendations
+![](https://github.com/boostcampaitech2-happyface/meetup-logs/blob/main/imgs/098896F9-0538-4D89-B126-AE3AC8D60088.png?raw=true)
 
 Q. extraction-based랑 generation-based mrc의 결과를 앙상블할 수도 있나요!! .. 어떤식으로 output앙상블이 가능한 지 더 여쭤봐도 될까요!
 - BLUE Score일 수도 있고, Rule base로 걸러서 어떤 모델의 output을 선택할 것인지의 ensemble로 보셔도 될 것 같고. 
