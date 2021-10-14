@@ -39,6 +39,9 @@ Q. mrc 이외의 모델을 사용해서 모델을 중간중간에 inference하�
 - 네.
 
 ### Useful MRC Reference
+- https://github.com/danqi/acl2020-openqa-tutorial
+- https://www.kaggle.com/c/chaii-hindi-and-tamil-question-answering
+- https://github.com/cooelf/AwesomeMRC
 - https://github.com/kakaobrain/pororo
 - https://github.com/EricFillion/happy-transformer
 - https://github.com/hellohaptik/multi-task-NLP
