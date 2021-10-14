@@ -15,6 +15,8 @@ Improved Baseline은 Embedding Layer을 resize하지 않아도 되는 간편함�
 - Sparse Embedding의 한계를 극복하기 위해 나오는 방법  -> Dense Embedding 고밀도의 벡터
 - 반대로 Sparse Embedding의 경우 정확히 일치해야 하는것을 찾을 때에는 더욱 효과적임.
 - 하지만 최근에는 대부분 Dense Embedding을 사용한다.
+- 다양한 PLM 을 사용해도 된다.
+
 
 ### 연주
 
