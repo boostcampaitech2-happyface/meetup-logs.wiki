@@ -11,6 +11,10 @@ Improved Baseline은 Embedding Layer을 resize하지 않아도 되는 간편함�
 ### 재영
 
 ### 준홍
+- Sparse Embedding의 한계: 차원수가 큰데 대부분 0이다 (압축으로 해결 가능), 유사성을 고려하지 못함
+- Sparse Embedding의 한계를 극복하기 위해 나오는 방법  -> Dense Embedding 고밀도의 벡터
+- 반대로 Sparse Embedding의 경우 정확히 일치해야 하는것을 찾을 때에는 더욱 효과적임.
+- 하지만 최근에는 대부분 Dense Embedding을 사용한다.
 
 ### 연주
 
