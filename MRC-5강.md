@@ -20,4 +20,18 @@ Improved Baseline은 Embedding Layer을 건드리지 않기 때문에, 기존에
 ### 세현
 
 ### 성욱
-
+- Embedding
+    - 실제로는 Sparse Embedding을 쓰는 동시에 Dense Embedding을 사용하거나, Dense Embedding만을 활용하여 Retrieval을 구축하는 것이 일반적으로 추천된다.
+- 시도 해볼 수 있는 것
+    - Question BERT [CLS] token과 Passage BERT [CLS] token 사이의 유사도를 구할 때, **유사도를 구하는 다양한 방법론** 생각해보기
+    - Question BERT, Passage BERT에서 BERT가 아닌 **다양한 PLM 모델을 활용**하여 fine-tuning 할 수 있다.
+    - 유사도를 구할 때, [CLS] token에 대한 embedding vector를을 사용하는데, **다른 유의미한 token**은 없을까?
+    - Negative Sampling을 진행할 때, Negative Example를 선택하는 방법론을 여러가지 적용해보기 (ex, 높은 TF-IDF score를 가지지만 답을 포함하지 않은 샘플 등) -> 실제로 정확도가 많이 올랐다고 한다.
+- How to make better dense encoding
+    - 학습 방법 개선 (e.g. DPR) -> Reference Paper 참조
+    - 인코더 모델 개선 (BERT보다 큰, 정확한 Pre-trained 모델)
+    - 데이터 개선 (더 많은 데이터, 전처리 등)
+    - MRC 모델의 성능향상도 중요하지만, 얼마나 올바른 문서를 찾아오는 가 역시 중요하다.
+- 궁금한 점
+    - Dense Encoding을 할 때, 학습 데이터는 어떤 것을 활용해야 하는가? -> 공개된 KorQuAD Dataset?! 혹은 Competition에서 제공된 dataset?!
+    - NLL을 사용하면 자동으로 Ground Truth와는 더 가까워지도록, 그리고 답이 아닌 Passage들과는 멀어지도록 학습되는가?
