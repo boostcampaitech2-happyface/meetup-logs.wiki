@@ -24,6 +24,7 @@
 
 ### 4주차 Peer Session Log
 - [2021-10-12](https://github.com/boostcampaitech2-happyface/meetup-logs/wiki/2021-10-12) : 국립국어원 Task 진행 순서 논의
+- [2021-10-13](https://github.com/boostcampaitech2-happyface/meetup-logs/wiki/2021-10-13) : 본격적인 수업 수강!
 
 ## Lecture Notes for MRC
 - [MRC 1강](https://github.com/boostcampaitech2-happyface/meetup-logs/wiki/MRC-1%EA%B0%95)
