@@ -29,7 +29,9 @@ sq와 ivf를 사용할 수 있게 해주는 라이브러리! 벡터값을 입력
 vector를 압축시키는 방법. 보통 4-byte floating point를 1-byte int로 바꿈
 - Pruning : Inverted File
 Clustering 후에 Inverted 과정을 거친 뒤 search 시에는 K-means 방식으로 찾는다.
+
 -FAISS : 앞에 말한 방법들이 구현되어있는 라이브러리이다. 벡터로 된 값들은 전부 사용 가능.
+
 ### 연주
 
 ### 현수
