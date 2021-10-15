@@ -25,7 +25,18 @@ bag of word에선 'the','a','가' 같은 단어가 매우 많이 등장할 것�
 ### 연주
 
 ### 현수
-Improved Baseline은 Embedding Layer을 건드리지 않기 때문에, 기존에 있는 hidden features를 그대로 사용함으로서, initiialized된 special token을 활용하지 않는 장점이 있다.
+* Passage Retrieval
+   * 질문에 맞는 문서를 찾는 과정
+   * Open Domain QA = Passage Retrieval + MRC
+* Passage Embedding:
+   * Sparse Embedding: BoW, Term value 등을 이용. 
+   * Term overlap을 정확하게 잡아 내야 할 때 유용
+   * Semantic 의미가 비슷하지만 다른 단어인 경우 비교 불가
+* TF-IDF (Term Frequency - Inverse Document Frequency):
+   * 단어 등장 빈도 x 단어가 제공하는 정보의 양
+* BM25
+   * TF-IDF + 문서 길이까지 고려해서 점수 계산
+   * 실제 검색 엔진, 추천 시스템 등에서 아직까지 많이 사용되는 알고리즘 
 
 ### 세현
 
