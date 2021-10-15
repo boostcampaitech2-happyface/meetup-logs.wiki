@@ -19,7 +19,17 @@ Improved Baseline은 Embedding Layer을 resize하지 않아도 되는 간편함�
 sq와 ivf를 사용할 수 있게 해주는 라이브러리! 벡터값을 입력으로 받기 때문에 단순 qa뿐 아니라 다양한 테스크에 사용할 수 있는 라이브러리,
 주어진 벡터에 대해 학습(클러스터링)한 후에 나눠진 값을 사용할 수 있다!   
 ### 준홍
+- Similarity Search는 이해하기 쉽게 L2 거리를 이용해 예시를 들었지만 계산을 위해서 inner product를 사용함
+이 방법을 MIPS(Maximum Inner Product Search)라 부른다.
+- 전 강의에서 가르켜준 방법은 BF방법으로 전부 구해서 argmax 해줬지만 이 방식은 문서 사이즈가 커지면 메모리 사용량이 너무 커진다.
+- Tradedoffs of similarity search
+![image](https://user-images.githubusercontent.com/30318926/137433675-8134486c-517e-4d98-bd24-3c182387f676.png)
 
+- Compression : Sqalar Quantization
+vector를 압축시키는 방법. 보통 4-byte floating point를 1-byte int로 바꿈
+- Pruning : Inverted File
+Clustering 후에 Inverted 과정을 거친 뒤 search 시에는 K-means 방식으로 찾는다.
+-FAISS : 앞에 말한 방법들이 구현되어있는 라이브러리이다. 벡터로 된 값들은 전부 사용 가능.
 ### 연주
 
 ### 현수
