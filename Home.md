@@ -27,6 +27,9 @@
 - [2021-10-13](https://github.com/boostcampaitech2-happyface/meetup-logs/wiki/2021-10-13) : 본격적인 수업 수강!
 - [2021-10-14](https://github.com/boostcampaitech2-happyface/meetup-logs/wiki/2021-10-14) : baselin code 살펴보기
 
+### 5주차 Peer Session Log
+- [2021-10-18](https://github.com/boostcampaitech2-happyface/meetup-logs/wiki/2021-10-18): 각자 상황 공유
+
 ## Lecture Notes for MRC
 - [MRC 1강](https://github.com/boostcampaitech2-happyface/meetup-logs/wiki/MRC-1%EA%B0%95)
 - [MRC 2강](https://github.com/boostcampaitech2-happyface/meetup-logs/wiki/MRC-2%EA%B0%95)
