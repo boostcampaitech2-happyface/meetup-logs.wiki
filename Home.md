@@ -29,6 +29,7 @@
 
 ### 5주차 Peer Session Log
 - [2021-10-18](https://github.com/boostcampaitech2-happyface/meetup-logs/wiki/2021-10-18): 각자 상황 공유
+- [2021-10-19]
 
 ## Lecture Notes for MRC
 - [MRC 1강](https://github.com/boostcampaitech2-happyface/meetup-logs/wiki/MRC-1%EA%B0%95)
