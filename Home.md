@@ -32,6 +32,7 @@
 - [2021-10-19](https://github.com/boostcampaitech2-happyface/meetup-logs/wiki/2021-10-19) :각자 상황 공유 및 DPR, T5 유용한 내용 공유
 - [2021-10-20](https://github.com/boostcampaitech2-happyface/meetup-logs/wiki/2021-10-20): 각자 상황 공유, To-do list 작성
 - [2021-10-21](https://github.com/boostcampaitech2-happyface/meetup-logs/wiki/2021-10-21)
+- [2021-10-22](https://github.com/boostcampaitech2-happyface/meetup-logs/wiki/2021-10-22)
 
 ## Lecture Notes for MRC
 - [MRC 1강](https://github.com/boostcampaitech2-happyface/meetup-logs/wiki/MRC-1%EA%B0%95)
