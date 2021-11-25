@@ -43,6 +43,8 @@
 - [2021-11-15](https://github.com/boostcampaitech2-happyface/meetup-logs/wiki/2021-11-15)
 ### 9주차 Peer Session Log
 - [2021-11-24](https://github.com/boostcampaitech2-happyface/meetup-logs/wiki/2021-11-24)
+- [2021-11-25](https://github.com/boostcampaitech2-happyface/meetup-logs/wiki/2021-11-25)
+
 ## Lecture Notes for MRC
 - [MRC 1강](https://github.com/boostcampaitech2-happyface/meetup-logs/wiki/MRC-1%EA%B0%95)
 - [MRC 2강](https://github.com/boostcampaitech2-happyface/meetup-logs/wiki/MRC-2%EA%B0%95)
